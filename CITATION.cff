@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this table or code, please cite it as below. The related Zenodo record (23-place field-kit dataset and vector maps) is listed under references."
+title: "Local circumstances for 392 towns: total solar eclipse of 2 August 2027 (JPL DE440s)"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-18"
+license: CC-BY-4.0
+authors:
+  - name: "Pith & Plate"
+    website: "https://pithandplate.com/"
+url: "https://pithandplate.com/2027-solar-eclipse/cities/"
+repository-code: "https://github.com/nderkowski/de440s-eclipse-2027"
+abstract: >-
+  Contact times (C1 to C4, local and UTC), totality duration, Sun altitude and
+  azimuth, distance to the path edge, and NASA POWER August mean cloud cover
+  for 392 towns in 103 countries (259 inside the path of totality, 133 partial),
+  computed from Besselian elements fitted to NASA JPL DE440s. Includes a lookup
+  command-line tool and an independent Skyfield cross-check.
+keywords:
+  - solar eclipse
+  - total solar eclipse
+  - 2027
+  - DE440s
+  - ephemeris
+  - Besselian elements
+  - Skyfield
+references:
+  - type: dataset
+    title: "2 August 2027 Total Solar Eclipse: Regional Path Maps, Printable Field Cards, and Local-Circumstance Dataset (Spain, Gibraltar, and the Nile Corridor)"
+    version: "v1.0.1"
+    authors:
+      - name: "Pith & Plate"
+    date-released: "2026-12-15"
+    doi: "10.5281/zenodo.25253288"
+    url: "https://doi.org/10.5281/zenodo.25253288"
+    license: CC-BY-4.0
